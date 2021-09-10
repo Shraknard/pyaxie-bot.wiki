@@ -17,7 +17,7 @@ Here are some usefull guides for creating linux server :
 
 ### **2) Create a discord bot**  
 
-[You can follow this tutorial to create and add a bot to your Discord Server](https://discordpy.readthedocs.io/en/stable/discord.html)
+[You can follow this tutorial to create and add a bot to your Discord Server](https://discordpy.readthedocs.io/en/stable/discord.html)  
 You also need to give it some autorisation to get the members names and IDs.  
 Go to https://discord.com/developers/applications/ -> Select your bot -> got to the "**Bot**" page -> Enable **Presence Intent** and **Server Members Intent**  
 
