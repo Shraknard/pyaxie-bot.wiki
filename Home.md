@@ -64,31 +64,6 @@ And if you want to uninstall, just stop the bot + delete the pyaxie-bot folder.
 
 **Note :** Commands must be sent in DM to the BOT **OR** in a Discord channel where the bot is enabled.
 
-**Commands for everybody :**
-
-`$infos` = Send all the infos about your account  
-`$infos 506011891353903121` = Send infos for the given discord ID  
-`$qr` = Send your QR code  
-`$mmr` = Send your current MMR  
-`$rank` = Send your current rank  
-`$axies` = Send the list of axies of your account  
-`$axies 506011891353903121` = Send axies list of given discord ID  
-`$profile` = Send link to the axie account of user  
-`$profile 506011891353903121` = Send link to the axie account of the specified user  
-`$self_payout 0xScholar_Personal_Address` = Allow scholar to claim and payout to the personal address they give. (NOT FULLY TESTED YET)  
-
-**Commands for manager :**
-
-`$claim 506011891353903121` = Claim for the given discord ID   
-`$all_claim` = Claim for all the scholars   
-`$all_mmr` = Send scholar list sorted by MMR  
-`$all_rank` = Send scholar list sorted by rank  
-`$all_axies`= Send list of all the axies in the scholarship   
-`$all_profiles`= Send list of all the scholars profiles  
-`$payout` = Split SLP and send the available SLP to manager and scholars  
-`$payout me` = Send all scholarship SLP directly to manager account with no split  
-`$transfer 0xfrom_address 0xto_addres amount` = Transfer SLP  
-
 ## Tips / infos
 
 - A user that is not in the **secret.yaml** file, will not be able to use the bot.
