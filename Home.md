@@ -23,7 +23,7 @@ Go to https://discord.com/developers/applications/ -> Select your bot -> got to 
 
 ### **3) Clone this repository** 
 
-Open a terminal on your linux server and clone the code : `git clone https://github.com/vmercadi/pyaxie-bot`  
+Open a terminal on your linux server and clone the code : `git clone https://github.com/Shraknard/pyaxie-bot`  
 
 ### **4) Edit the secret.yaml file**
 
